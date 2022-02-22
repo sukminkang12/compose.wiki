@@ -52,3 +52,6 @@ remeber의 한 가지 약점은 Composable이 유지되는 동안에만 작동�
 이를 remeberSaveable로 방지할 수 있다.
 ### Animating
 Compose는 다양한 효과를 제공한다. 애니메이션 기능을 제공하는데 Spring 기반 애니메이션을 활용할 수 있다.
+### Theme
+Theme을 구성하여 화면의 기본 규칙을 지정할 수 있다. 참고로 다크모드의 Theme도 구성가능하다.  
+Theme을 구성한 뒤 Theme의 Scope을 이용하여 Composable을 작동시킬 수 있다. 
