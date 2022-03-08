@@ -78,5 +78,3 @@ composable에 메모리를 추가할 때 항상 "일부 호출자가 이것을 �
 ### remember 의 버그 
 remember는 composition에 값을 저장하고 호출된 composable이 제거되면 해당 값을 잃어버린다.  
 이를 'state hoisting'을 활용하여 해결 할 수 있다.  
-
-## State in Compose 
