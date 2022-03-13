@@ -19,7 +19,7 @@ UI/UX에 있는 argument를 그대로 갖고와서 navController를 이용하여
 그렇게 되면 어떤 컴포넌트에대한 이벤트가 발생 했을 때 해당 컴포넌트가 갖고있는 인수를 갖고서 navController가 navigate하고,  
 올바른 화면(destination)이 유저에게 보여지게 된다.   
 
-### Enable deep link support
+## Enable deep link support
 ### Intent filter
 딥링크와 굉장히 유사한 특징인데 마찬가지로 딥링크에대한 처리를 지원한다.  
 intent-filter를 manifest 파일에 선언하고, scheme과 host에 따라 적절한 화면으로 이동한다.  
